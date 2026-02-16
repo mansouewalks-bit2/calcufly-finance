@@ -1,0 +1,17 @@
+{
+  "name": "calcufly-finance",
+  "version": "1.0.0",
+  "description": "Professional finance calculator functions - mortgage, loan, investment, retirement, tax calculations. By CalcuFly.com",
+  "main": "index.js",
+  "keywords": ["finance", "calculator", "mortgage", "loan", "investment", "compound-interest", "amortization", "retirement", "tax", "roi", "apr", "apy", "debt", "savings", "budget"],
+  "author": "CalcuFly <contact@calcufly.com>",
+  "license": "MIT",
+  "homepage": "https://calcufly.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mansouewalks-bit2/calcufly-finance"
+  },
+  "bugs": {
+    "url": "https://github.com/mansouewalks-bit2/calcufly-finance/issues"
+  }
+}
